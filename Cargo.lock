@@ -378,12 +378,12 @@ dependencies = [
  "anyhow",
  "indexmap",
  "jni",
- "libc",
  "log",
  "memmap2",
  "prop-rs-android",
  "rsbinder",
  "rsbinder-aidl",
+ "rustix",
  "serde",
  "serde_json",
  "toml",
@@ -1069,7 +1069,7 @@ dependencies = [
 [[package]]
 name = "prop-rs"
 version = "0.2.0"
-source = "git+https://github.com/KernelSU2/ksu_props?rev=ddb6ee7294467f7f25bad2118e9e24eee104144b#ddb6ee7294467f7f25bad2118e9e24eee104144b"
+source = "git+https://github.com/KernelSU2/ksu_props?rev=f5c0e7385634e417092aee53611d9447033045de#f5c0e7385634e417092aee53611d9447033045de"
 dependencies = [
  "prost",
 ]
@@ -1077,7 +1077,7 @@ dependencies = [
 [[package]]
 name = "prop-rs-android"
 version = "0.2.0"
-source = "git+https://github.com/KernelSU2/ksu_props?rev=ddb6ee7294467f7f25bad2118e9e24eee104144b#ddb6ee7294467f7f25bad2118e9e24eee104144b"
+source = "git+https://github.com/KernelSU2/ksu_props?rev=f5c0e7385634e417092aee53611d9447033045de#f5c0e7385634e417092aee53611d9447033045de"
 dependencies = [
  "libc",
  "log",
@@ -1245,9 +1245,9 @@ dependencies = [
 
 [[package]]
 name = "rustix"
-version = "1.1.5"
+version = "1.1.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "891efababe418670775f199f0d233d84843c227a0949a883ce15b37c78d6629d"
+checksum = "e5e76742e5294153d4dde1207dbec5bdd81eef6fabdc0d2118babadabfd858aa"
 dependencies = [
  "bitflags",
  "errno",
